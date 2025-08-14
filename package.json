@@ -1,0 +1,26 @@
+{
+  "name": "snowflake-auto-clicker",
+  "version": "1.0.0",
+  "description": "A Node.js application that performs automated clicks at defined coordinates",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "get-mouse-pos": "node index.js --mouse-pos",
+    "start-single": "node index.js -1200 60 3007",
+    "start-single-verbose": "node index.js 1200 60 3007 left 3000",
+    "start-parallel": "node index.js -1040 60 37007 & node index.js -1042 60 43017",
+    "start-parallel-two-windows": "node index.js -1040 60 27007 & node index.js -111 60 43017",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "automation",
+    "click",
+    "nutjs",
+    "mouse"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.6"
+  }
+}
